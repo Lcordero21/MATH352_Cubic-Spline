@@ -65,6 +65,11 @@ def main() -> None:
     filter3 = (x>pt3[0]) & (x<pt4[0])
     plt.plot(x[filter3],y3[filter3])
 
+    plt.plot(pt1[0],pt1[1], marker = 'o')
+    plt.plot(pt2[0],pt2[1], marker = 'o')
+    plt.plot(pt3[0],pt3[1], marker = 'o')
+    plt.plot(pt4[0],pt4[1], marker = 'o')
+    
     plt.show()
 
 
